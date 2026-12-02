@@ -18,7 +18,7 @@ This plan holds direction, decisions and what was learnt. It doesn't track work:
 
 - **Vercel:** `mb-factory-console` and `tastebook` paused (`vercel project pause`, which needs the user to confirm in a terminal). This stops the hourly cron, Queues wake-ups, webhooks and tastebook.dev.
 - **Neon** (both free plans, so storage costs nothing): every compute `disabled`. `mb-factory-db` (`odd-poetry-81434778` in the Vercel-managed org `org-blue-queen-10062343`): `ep-patient-wildflower-b7h1t4v1`. Tastebook: production `ep-weathered-sea-zacwdl0w`, `previews-base` `ep-raspy-wildflower-zaaxp261`, and the two preview computes `ep-soft-truth-zakggurb` and `ep-falling-king-zaxi0psf`.
-- **Sentry:** the uptime monitor for tastebook.dev is disabled (the user, in Sentry), so a paused site doesn't send downtime emails.
+- **Sentry:** the uptime monitor for tastebook.dev (`2536642`, project `sentry-gray-fountain`) is disabled, so a paused site doesn't send downtime emails.
 - **GitHub:** `Milo-Bedini/tastebook` archived, which stops its Actions (staff email, backup, mutation, CI, factory) and Dependabot. In this repo, `governor.yml`, `stage.yml` and `deploy-console.yml` are disabled.
 - **claude.ai:** the design routine `trig_015ytNVnxYsCys81Mnm6A8N4` is disabled. The mail triage routine isn't the factory's and was left alone.
 - **Laptop:** the `statusLine` in `~/.claude/settings.json` runs `npx -y ccstatusline@latest` directly, without `cli/status-line.sh`.
